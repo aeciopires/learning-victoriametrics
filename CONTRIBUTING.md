@@ -104,7 +104,7 @@ This repository holds no application source code. It is a GitOps configuration r
 .
 ├── run.sh                       # Creates the kind cluster, installs MetalLB + ArgoCD via Helm,
 │                                 # then applies every helm-apps/<app>/application.yaml via kubectl
-├── Makefile                     # make up | down | recreate | tools | helm-plugins (runs run.sh through mise exec)
+├── Makefile                     # make help | up | down | recreate | tools | helm-plugins (runs run.sh through mise exec)
 ├── mise.toml                    # CLI versions (kind, kubectl, helm 4, argocd, cmctl, jq) + helm-plugins task
 ├── REQUIREMENTS.md              # Common to every OS: tools of mise + versions, Helm plugins, kind, inotify, optionals
 ├── softwares-ubuntu.md          # Ubuntu only: apt packages, docker, mise install, permanent inotify limits
