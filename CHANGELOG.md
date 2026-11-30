@@ -3,6 +3,7 @@
 <!-- TOC -->
 
 - [Changelog](#changelog)
+- [1.5.0](#150)
 - [1.4.0](#140)
 - [1.3.0](#130)
 - [1.2.0](#120)
@@ -10,6 +11,25 @@
 - [1.0.0](#100)
 
 <!-- TOC -->
+
+# 1.5.0
+
+Date: 2026/11/30
+
+- Bump software versions:
+  - ArgoCD: 3.6.1 -> 3.6.3 (image and ``argocd`` CLI)
+    - helm chart: 10.18.0 -> 10.20.0
+  - VictoriaMetrics Cluster (all components): 1.156.0 -> 1.157.0
+    - helm chart: 0.55.0 -> 0.56.0
+  - VictoriaLogs Cluster (all components): 1.54.0 -> 1.55.0
+    - helm chart: 0.2.12 -> 0.2.13
+  - VictoriaTraces Cluster: kept at v0.13.0 (helm chart 0.2.13)
+    - vmauth image: v1.156.0 -> v1.157.0
+  - kube-prometheus-stack: 93.3.1 -> 94.2.2
+    - Grafana: 13.3.1 -> 13.3.2 (grafana helm chart 14.4.2 -> 14.6.1)
+    - Alertmanager Pods no longer mount a service account token by default (``alertmanager.alertmanagerSpec.automountServiceAccountToken: false``, see the chart UPGRADE.md)
+  - kubectl: 1.37.2 -> 1.37.3
+  - Unchanged (already latest): Prometheus-Operator v0.95.2, Prometheus v3.16.0, kind 0.33.0 / node image v1.37.0, MetalLB 0.16.2, cert-manager v1.21.3, Envoy Gateway v1.10.0, metrics-server 0.9.1 (chart 3.14.0), kube-pires 2.0.0 (tag v7.0.0), Helm 4.3.2, cmctl 2.6.2, jq 1.8.2
 
 # 1.4.0
 
