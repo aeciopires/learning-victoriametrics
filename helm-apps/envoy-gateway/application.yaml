@@ -23,7 +23,7 @@ spec:
   # It also installs the Gateway API CRDs (standard channel) and the Envoy Gateway CRDs.
   - repoURL: docker.io/envoyproxy
     chart: gateway-helm
-    targetRevision: v1.10.0
+    targetRevision: v1.10.1
     helm:
       valueFiles:
       - $values/helm-apps/envoy-gateway/values.yaml

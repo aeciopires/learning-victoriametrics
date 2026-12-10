@@ -57,12 +57,12 @@ mise ls --current
 
 | Tool | Version | Description | Reference |
 |---|---|---|---|
-| ``argocd`` | 3.6.3 | ArgoCD CLI | https://argo-cd.readthedocs.io/en/stable/ |
+| ``argocd`` | 3.6.6 | ArgoCD CLI | https://argo-cd.readthedocs.io/en/stable/ |
 | ``cmctl`` | 2.6.2 | cert-manager CLI, used by ``run.sh`` to wait for the cert-manager API | https://cert-manager.io/docs/reference/cmctl/ |
-| ``helm`` | 4.3.2 | **Helm 4**. Helm 3 is not supported: ``make`` and ``run.sh`` fail if ``helm`` isn't version 4 | https://helm.sh/docs/overview/ |
+| ``helm`` | 4.3.3 | **Helm 4**. Helm 3 is not supported: ``make`` and ``run.sh`` fail if ``helm`` isn't version 4 | https://helm.sh/docs/overview/ |
 | ``jq`` | 1.8.2 | JSON processor | https://jqlang.org/ |
 | ``kind`` | 0.33.0 | Kubernetes in Docker, creates the local cluster | https://kind.sigs.k8s.io/ |
-| ``kubectl`` | 1.37.3 | Kubernetes CLI | https://kubernetes.io/docs/reference/kubectl/ |
+| ``kubectl`` | 1.37.4 | Kubernetes CLI | https://kubernetes.io/docs/reference/kubectl/ |
 
 Every tool uses the [aqua backend](https://mise.jdx.dev/dev-tools/backends/aqua.html) of mise (official release binaries, verified with checksums). To bump a version, change it in [mise.toml](mise.toml) (and in the table above) and run ``mise install``.
 
