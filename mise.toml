@@ -10,12 +10,12 @@
 # When bumping a version here, update CHANGELOG.md too.
 
 [tools]
-"aqua:argoproj/argo-cd" = "3.6.3"        # argocd CLI
+"aqua:argoproj/argo-cd" = "3.6.6"        # argocd CLI
 "aqua:cert-manager/cmctl" = "2.6.2"      # cert-manager CLI
-"aqua:helm/helm" = "4.3.2"               # Helm 4 (Helm 3 is not supported)
+"aqua:helm/helm" = "4.3.3"               # Helm 4 (Helm 3 is not supported)
 "aqua:jqlang/jq" = "1.8.2"
 "aqua:kubernetes-sigs/kind" = "0.33.0"
-"aqua:kubernetes/kubernetes/kubectl" = "1.37.3"
+"aqua:kubernetes/kubernetes/kubectl" = "1.37.4"
 
 [tasks.helm-plugins]
 description = "Install the helm-diff and helm-secrets plugins (Helm 4, signed tarballs verified with the maintainers' GPG keys)"
@@ -23,7 +23,7 @@ run = '''
 #!/usr/bin/env bash
 set -euo pipefail
 
-HELM_DIFF_VERSION="3.15.15"
+HELM_DIFF_VERSION="3.15.16"
 HELM_SECRETS_VERSION="4.7.11"
 
 OS_NAME=$(uname -s | tr '[:upper:]' '[:lower:]' | sed 's/darwin/macos/')

@@ -3,6 +3,7 @@
 <!-- TOC -->
 
 - [Changelog](#changelog)
+- [1.6.0](#160)
 - [1.5.0](#150)
 - [1.4.0](#140)
 - [1.3.0](#130)
@@ -11,6 +12,25 @@
 - [1.0.0](#100)
 
 <!-- TOC -->
+
+# 1.6.0
+
+Date: 2026/12/10
+
+- Bump software versions:
+  - ArgoCD: 3.6.3 -> 3.6.6 (image and ``argocd`` CLI)
+    - helm chart: 10.20.0 -> 10.20.9
+  - VictoriaMetrics Cluster (all components): 1.157.0 -> 1.158.0
+    - helm chart: 0.56.0 -> 0.57.0
+    - Update notes of v1.158.0: state-changing HTTP endpoints of ``vmselect``/``vmstorage`` (for example ``/api/v1/admin/tsdb/delete_series`` and ``/snapshot/create``) accept only ``POST``, and multiple ``extra_filters`` are merged with ``and`` logic. See https://github.com/VictoriaMetrics/VictoriaMetrics/releases/tag/v1.158.0
+  - VictoriaTraces Cluster: kept at v0.13.0 (helm chart 0.2.13)
+    - vmauth image: v1.157.0 -> v1.158.0
+  - kube-prometheus-stack: 94.2.2 -> 94.7.1 (Grafana 13.4.0, Alertmanager v0.35.1)
+  - Envoy Gateway: v1.10.0 -> v1.10.1
+  - Helm: 4.3.2 -> 4.3.3
+  - kubectl: 1.37.3 -> 1.37.4
+  - helm-diff plugin: 3.15.15 -> 3.15.16
+  - Unchanged (already latest): Prometheus-Operator v0.95.2, Prometheus v3.16.0, kind 0.33.0 / node image v1.37.0, MetalLB 0.16.2, cert-manager v1.21.3, VictoriaLogs Cluster v1.55.0 (chart 0.2.13), metrics-server 0.9.1 (chart 3.14.0), kube-pires 2.0.0, cmctl 2.6.2, jq 1.8.2, helm-secrets 4.7.11
 
 # 1.5.0
 
